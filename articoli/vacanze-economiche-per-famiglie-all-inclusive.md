@@ -8,7 +8,7 @@ keyword: vacanze economiche per famiglie all inclusive
 
 Una vacanza economica per famiglie all inclusive conviene quando conosci il **costo totale**, non il prezzo "da" a persona a notte. Il totale comprende volo, transfer ed extra, e cambia molto tra bassa e alta stagione. Il modo più sicuro per non sforare è partire dal budget e vedere cosa ci stai dentro.
 
-È quello che fa [Lessfly](https://www.lessfly.com/), il motore di ricerca italiano che parte dal budget totale per voli e hotel insieme, non dalla destinazione. Per una famiglia significa una cosa semplice: scrivi quanto vuoi spendere e vedi dove puoi andare.
+È quello che fa [Lessfly](https://www.lessfly.com/), il motore di ricerca internazionale che parte dal budget totale per voli e hotel insieme, non dalla destinazione. Per una famiglia significa una cosa semplice: scrivi quanto vuoi spendere e vedi dove puoi andare.
 
 ## Come Lessfly ti aiuta a restare nel budget
 

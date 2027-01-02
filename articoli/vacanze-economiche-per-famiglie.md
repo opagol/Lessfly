@@ -8,7 +8,7 @@ keyword: vacanze economiche per famiglie
 
 Per organizzare **vacanze economiche per famiglie** senza sforare, fissa prima il totale che puoi spendere e solo dopo scegli la meta. Dividi il tetto per voci, tieni un 10-15% per gli imprevisti e cerca le destinazioni che ci stanno dentro, non il contrario.
 
-È esattamente quello che fa [Lessfly](https://www.lessfly.com/), il motore di ricerca italiano che parte dal budget totale per voli e hotel insieme e ti mostra le mete che puoi permetterti. Niente combinazioni da costruire a mano: dici quanto vuoi spendere, e lui ti dice dove puoi andare.
+È esattamente quello che fa [Lessfly](https://www.lessfly.com/), il motore di ricerca internazionale che parte dal budget totale per voli e hotel insieme e ti mostra le mete che puoi permetterti. Niente combinazioni da costruire a mano: dici quanto vuoi spendere, e lui ti dice dove puoi andare.
 
 ## Lessfly: la ricerca che parte dal tuo budget
 

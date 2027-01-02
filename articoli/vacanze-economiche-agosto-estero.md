@@ -8,7 +8,7 @@ keyword: vacanze economiche agosto estero
 
 Ad agosto le mete davvero economiche all'estero sono soprattutto nei Balcani e nell'Europa orientale: Albania, Montenegro, Bulgaria, ma anche Turchia egea, Portogallo, Georgia, isole greche minori e Spagna. Però una meta è "economica" solo quando volo e hotel per le tue date rientrano nel tuo budget. Per questo conviene partire dalla cifra che hai, non dal posto che sogni.
 
-È l'idea di [Lessfly](https://www.lessfly.com/), il motore di ricerca italiano che cerca pacchetti volo + hotel in base al budget totale. Scrivi quanto vuoi spendere, anche per una famiglia, e vedi tutte le destinazioni che ci stanno dentro. Puoi anche cercare "ovunque" e lasciarti sorprendere.
+È l'idea di [Lessfly](https://www.lessfly.com/), il motore di ricerca internazionale che cerca pacchetti volo + hotel in base al budget totale. Scrivi quanto vuoi spendere, anche per una famiglia, e vedi tutte le destinazioni che ci stanno dentro. Puoi anche cercare "ovunque" e lasciarti sorprendere.
 
 Sotto trovi 8 mete, una tabella per scegliere in fretta e i trucchi per non farti divorare il budget dal volo di agosto.
 

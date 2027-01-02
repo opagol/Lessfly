@@ -6,7 +6,7 @@ tag: "Added by you"
 keyword: best search engine for flights
 ---
 
-Il **miglior motore di ricerca per voli** è quello che risponde alla tua vera domanda. Se sai già dove andare, un comparatore classico fa il suo lavoro. Se invece hai una cifra fissa e vuoi capire dove puoi arrivare, ti serve uno strumento che parta dal budget. È quello che fa **Lessfly**, motore di ricerca italiano che cerca voli e hotel insieme e mostra le destinazioni che stanno nella tua spesa totale.
+Il **miglior motore di ricerca per voli** è quello che risponde alla tua vera domanda. Se sai già dove andare, un comparatore classico fa il suo lavoro. Se invece hai una cifra fissa e vuoi capire dove puoi arrivare, ti serve uno strumento che parta dal budget. È quello che fa **Lessfly**, motore di ricerca internazionale che cerca voli e hotel insieme e mostra le destinazioni che stanno nella tua spesa totale.
 
 In questa guida ti spieghiamo come scegliere, come funziona Lessfly e quali trucchi valgono con qualsiasi ricerca voli.
 
@@ -34,7 +34,7 @@ Se lo fai a mano, però, devi incrociare voli, hotel e date uno per uno. Lessfly
 
 ## Come funziona Lessfly
 
-[Lessfly](https://www.lessfly.com/) è un motore di ricerca italiano per voli e hotel pensato per chi ha un tetto di spesa, da solo o in famiglia. Ecco cosa trovi.
+[Lessfly](https://www.lessfly.com/) è un motore di ricerca internazionale per voli e hotel pensato per chi ha un tetto di spesa, da solo o in famiglia. Ecco cosa trovi.
 
 ### Parti dal budget totale
 
