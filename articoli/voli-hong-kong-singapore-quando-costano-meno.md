@@ -1,25 +1,25 @@
 ---
 slug: voli-hong-kong-singapore-quando-costano-meno
 titolo: "Hong Kong–Singapore: in quali mesi il volo costa meno (e quando conviene stare a casa)"
-descrizione: "Voli da Hong Kong a Singapore mese per mese: prezzi reali da 517 € in due, i periodi da evitare nel 2027 e come trovare la data più conveniente."
+descrizione: "Voli da Hong Kong a Singapore mese per mese: prezzi reali da 4.350 HK$ in due, i periodi da evitare nel 2027 e come trovare la data più conveniente."
 tag: "Ricerca per mese"
 keyword: voli hong kong singapore
 ---
 
-Il prezzo migliore che abbiamo trovato per un **volo da Hong Kong a Singapore** è di 517 € in due, andata e ritorno, a fine febbraio. Per lo stesso viaggio a novembre ne servono 785. Sono 268 € di differenza, per un volo di circa quattro ore.
+Il prezzo migliore che abbiamo trovato per un **volo da Hong Kong a Singapore** è di 4.350 HK$ in due, andata e ritorno, a fine febbraio. Per lo stesso viaggio a novembre ne servono 6.630. Sono 2.280 HK$ di differenza, per un volo di circa quattro ore.
 
 ## Sei mesi a confronto
 
-Abbiamo chiesto a [Lessfly](https://www.lessfly.com/) un viaggio di quattro notti, un mese alla volta. Prezzi del 2 gennaio 2027, solo volo, **2 adulti**.
+Abbiamo chiesto a [Lessfly](https://www.lessfly.com/) un viaggio di quattro notti, un mese alla volta. Prezzi del 2 gennaio 2027, solo volo, **2 adulti**, in dollari di Hong Kong.
 
 | Date trovate | Totale per 2 | A persona |
 |---|---|---|
-| 26 febbraio – 3 marzo | **517 €** | 259 € |
-| 2–7 settembre | **558 €** | 279 € |
-| 3–8 marzo | **564 €** | 282 € |
-| 6–11 maggio | **595 €** | 298 € |
-| 6–11 luglio | **604 €** | 302 € |
-| 6–10 novembre | **785 €** | 393 € |
+| 26 febbraio – 3 marzo | **4.350 HK$** | 2.175 HK$ |
+| 2–7 settembre | **4.698 HK$** | 2.349 HK$ |
+| 3–8 marzo | **4.744 HK$** | 2.372 HK$ |
+| 6–11 maggio | **5.001 HK$** | 2.501 HK$ |
+| 6–11 luglio | **5.083 HK$** | 2.542 HK$ |
+| 6–10 novembre | **6.630 HK$** | 3.315 HK$ |
 
 È una fotografia, non una statistica: un prezzo per mese, letto in un giorno solo. Però un'indicazione la dà. Le occasioni migliori stanno **subito dopo il Capodanno cinese** e **all'inizio di settembre**, quando le vacanze sono finite. Novembre, visto da gennaio, è ancora caro: le tariffe lontane possono scendere, e conviene ricontrollarle.
 
@@ -46,7 +46,7 @@ Singapore è quasi sull'equatore: fa caldo tutto l'anno e può piovere in qualun
 4. Ripeti la ricerca sul mese prima e su quello dopo.
 5. Se vuoi confrontare più possibilità, lascia un intervallo nelle notti, per esempio da 3 a 5.
 
-Il budget puoi scriverlo anche in dollari di Hong Kong o di Singapore: la valuta si cambia accanto alla cifra.
+Il budget scrivilo in dollari di Hong Kong, oppure di Singapore se parti da lì: la valuta si cambia accanto alla cifra.
 
 ## Il biglietto più basso non è sempre il migliore
 

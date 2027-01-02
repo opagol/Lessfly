@@ -1,29 +1,29 @@
 ---
 slug: voli-europa-australia-periodo-migliore
-titolo: "Dall'Europa all'Australia senza svenarsi: il mese in cui il volo costa 700 € in meno"
+titolo: "Dall'Europa all'Australia senza svenarsi: il mese in cui il volo costa il 30% in meno"
 descrizione: "Voli dall'Europa all'Australia: prezzi reali per Sydney da Londra, Milano e Francoforte, il periodo migliore per risparmiare e quello per il clima."
 tag: "Solo volo"
 keyword: voli europa australia periodo migliore
 ---
 
-Il periodo in cui volare in Australia costa meno è, quasi sempre, quello in cui gli europei non ci pensano: **maggio**. Da Londra a Sydney abbiamo trovato 1.575 € in due a maggio e 2.272 € a novembre. Sono quasi 700 € di differenza per lo stesso viaggio.
+Il periodo in cui volare in Australia costa meno è, quasi sempre, quello in cui gli europei non ci pensano: **maggio**. Da Londra a Sydney abbiamo trovato 1.314 £ in due a maggio e 1.890 £ a novembre: il 30% in meno per lo stesso viaggio.
 
 ## Cosa dicono i prezzi
 
-Solo volo, andata e ritorno per **2 adulti**, circa due settimane. Prezzi letti su [Lessfly](https://www.lessfly.com/) il 2 gennaio 2027, un mese alla volta.
+Solo volo, andata e ritorno per **2 adulti**, circa due settimane. Prezzi letti su [Lessfly](https://www.lessfly.com/) il 2 gennaio 2027, un mese alla volta. Da Londra sono in sterline, dalle città dell'area euro in euro.
 
 | Da Londra a Sydney | Totale per 2 | A persona |
 |---|---|---|
-| 4–20 maggio | **1.575 €** | 788 € |
-| 14–30 marzo | **1.713 €** | 857 € |
-| 8–24 settembre | **2.214 €** | 1.107 € |
-| 3–19 novembre | **2.272 €** | 1.136 € |
+| 4–20 maggio | **1.314 £** | 657 £ |
+| 14–30 marzo | **1.427 £** | 714 £ |
+| 8–24 settembre | **1.845 £** | 923 £ |
+| 3–19 novembre | **1.890 £** | 945 £ |
 
 E a maggio, partendo da altre città:
 
 | Partenza | Date trovate | Totale per 2 |
 |---|---|---|
-| Londra | 4–20 maggio | **1.575 €** |
+| Londra | 4–20 maggio | **1.314 £** (1.575 €) |
 | Francoforte | 25 maggio – 10 giugno | **1.808 €** |
 | Milano | 4–20 maggio | **1.885 €** |
 
@@ -41,7 +41,7 @@ L'Australia è grande quanto un continente, perché lo è. Mentre a Sydney a mag
 
 Il trucco, quindi, è far coincidere prezzo basso e clima buono: **a maggio o a giugno vola verso il nord**. Se invece sogni Capodanno davanti all'Opera House, paga il biglietto con serenità e prenota con molti mesi di anticipo, perché fra metà dicembre e gennaio la domanda è al massimo.
 
-**Marzo** è il compromesso migliore per Sydney: il mare è ancora caldo e il volo costava circa 560 € in meno che a novembre.
+**Marzo** è il compromesso migliore per Sydney: il mare è ancora caldo e il volo costava circa 460 £ in meno, da Londra, che a novembre.
 
 ## Parti da più aeroporti insieme
 
